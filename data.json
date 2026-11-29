@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T04:03:39.631207Z",
+  "updated": "2026-11-29T13:15:44.161705Z",
   "fg_us": {
     "value": 42,
     "label": "Fear"
@@ -9,12 +9,12 @@
     "label": "Extreme Fear"
   },
   "bitcoin": {
-    "price": 59233,
-    "change_pct": -1.29
+    "price": 58867,
+    "change_pct": -0.55
   },
   "ethereum": {
-    "price": 1641.56,
-    "change_pct": -1.42
+    "price": 1632.73,
+    "change_pct": -0.87
   },
   "qqq": {
     "price": 650.99,
@@ -34,8 +34,8 @@
     "change_pct": 2.61
   },
   "gold": {
-    "price": 3639.6,
-    "change_pct": 2.94
+    "price": 3668.5,
+    "change_pct": 3.75
   },
   "oil": {
     "price": 83.08,
