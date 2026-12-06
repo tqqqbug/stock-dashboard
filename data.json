@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:19:26.331088Z",
+  "updated": "2026-12-06T21:23:14.564245Z",
   "fg_us": {
     "value": 45,
     "label": "Fear"
@@ -9,12 +9,12 @@
     "label": "Extreme Fear"
   },
   "bitcoin": {
-    "price": 46584,
-    "change_pct": 12.19
+    "price": 46641,
+    "change_pct": 7.06
   },
   "ethereum": {
-    "price": 1430.64,
-    "change_pct": 12.3
+    "price": 1445.46,
+    "change_pct": 8.15
   },
   "qqq": {
     "price": 654.41,
@@ -42,8 +42,8 @@
     "change_pct": -1.43
   },
   "usdkrw": {
-    "price": 1322.7,
-    "change_pct": 0.48
+    "price": 1318.08,
+    "change_pct": 0.13
   },
   "jpykrw": {
     "price": 818.04,
