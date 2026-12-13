@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:17:07.974926Z",
+  "updated": "2026-12-13T16:15:54.282506Z",
   "fg_us": {
     "value": 39,
     "label": "Fear"
@@ -9,12 +9,12 @@
     "label": "Extreme Fear"
   },
   "bitcoin": {
-    "price": 47884,
-    "change_pct": 1.01
+    "price": 47844,
+    "change_pct": -0.75
   },
   "ethereum": {
-    "price": 1466.82,
-    "change_pct": 0.78
+    "price": 1476.97,
+    "change_pct": 0.23
   },
   "qqq": {
     "price": 640.57,
