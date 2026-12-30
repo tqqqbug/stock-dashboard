@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T02:39:34.477758Z",
+  "updated": "2026-12-30T09:51:37.921387Z",
   "fg_us": {
     "value": 58,
     "label": "Greed"
@@ -9,12 +9,12 @@
     "label": "Extreme Fear"
   },
   "bitcoin": {
-    "price": 47978,
-    "change_pct": -2.06
+    "price": 48603,
+    "change_pct": -0.06
   },
   "ethereum": {
-    "price": 1539.45,
-    "change_pct": -2.25
+    "price": 1573.27,
+    "change_pct": 0.98
   },
   "qqq": {
     "price": 674.72,
@@ -27,30 +27,30 @@
     "change_pct": -0.31
   },
   "vix": {
-    "value": 15.55
+    "value": 15.69
   },
   "ndx": {
     "price": 27755.77,
     "change_pct": -0.6
   },
   "gold": {
-    "price": 3562.9,
-    "change_pct": -1.12
+    "price": 3560.8,
+    "change_pct": -0.1
   },
   "oil": {
-    "price": 78.3,
-    "change_pct": -1.99
+    "price": 77.69,
+    "change_pct": -1.57
   },
   "usdkrw": {
-    "price": 1335.98,
-    "change_pct": -0.09
+    "price": 1332.78,
+    "change_pct": -0.33
   },
   "jpykrw": {
-    "price": 818.8,
-    "change_pct": -0.43
+    "price": 817.8,
+    "change_pct": -0.56
   },
   "fg_kr": {
-    "value": 48,
+    "value": 49,
     "label": "Neutral"
   },
   "put_call": {
